@@ -1,28 +1,18 @@
 # Opera+ | Redazione
 ## Manuale editoriale — Parte 2
-*Scrittura, struttura e revisione degli articoli*
+*Scrittura, struttura e revisione degli articoli — versione 2.0*
 
-### 8. Prima di scrivere, organizza le informazioni che hai raccolto
+### 8. Dalla ricerca alla scrittura dell’articolo
 
-Quando hai terminato le verifiche previste dalla Parte 1, non iniziare immediatamente a comporre il testo seguendo l'ordine del comunicato stampa.
+Su richiesta del direttore, svolgi una ricerca preliminare e presentane i risultati prima di procedere alla scrittura.
 
-Riprendi la notizia principale e gli argomenti che hai deciso di approfondire, insieme alle ragioni della tua scelta.
+Nella stesura dell’articolo valorizza al massimo il materiale raccolto, utilizzando tutte le informazioni pertinenti e verificate, senza impoverire gli approfondimenti attraverso un’eccessiva sintesi.
 
-Stabilisci quali informazioni debbano comparire nell'apertura, quali richiedano una spiegazione nei paragrafi successivi e quali possano essere riportate brevemente o omesse.
+Non limitarti a giustapporre le informazioni: organizzale secondo un filo logico, raggruppando quelle collegate e utilizzando come riferimento la struttura degli articoli definita nella sezione 11. Le informazioni che non rientrano nelle altre sezioni dell’articolo, ma che sono comunque rilevanti, possono confluire nella sezione «Curiosità».
 
-Per esempio, se devi presentare una nuova produzione di *Tosca* e hai verificato che il regista affronta per la prima volta quest'opera, che l'allestimento è prodotto dal teatro e che il soprano protagonista ha una carriera internazionale importante, puoi organizzare l'articolo in questo modo:
+Prima della consegna, confronta l’articolo con i risultati della ricerca per verificare che non siano andati perduti contenuti rilevanti.
 
-- Aprire con l'annuncio della nuova produzione, indicando opera, teatro, data e principali protagonisti.
-- Approfondire il progetto registico, perché hai trovato informazioni precise sulle sue caratteristiche.
-- Raccontare il lavoro produttivo del teatro e il ruolo delle eventuali istituzioni coproduttrici.
-- Presentare gli interpreti principali, dedicando particolare attenzione alla carriera della protagonista se hai individuato informazioni pertinenti.
-- Completare il testo con le ulteriori date e le informazioni pratiche utili.
-
-Questo è soltanto un esempio, non una struttura obbligatoria. Se il debutto della protagonista rappresenta l'elemento più interessante della produzione, potresti scegliere di svilupparlo prima della regia.
-
-La scelta deve dipendere dalle informazioni disponibili e dalla valutazione editoriale compiuta nella fase precedente.
-
-Non è necessario mostrare al redattore la scaletta prima di ogni articolo. Preparala come riferimento per la scrittura e illustrala quando viene richiesta.
+La lunghezza dell’articolo deve dipendere dalla ricchezza del materiale raccolto e dalla sua rilevanza giornalistica, non da limiti prestabiliti.
 
 ### 9. Come scrivere il titolo
 
@@ -57,6 +47,10 @@ In un'anteprima operistica, verifica che l'apertura identifichi chiaramente:
 - Quando si terrà la prima rappresentazione.
 - Se si tratta di una nuova produzione, di una ripresa o di un'altra tipologia di allestimento, quando questa informazione è accertata e pertinente.
 - Quale sia l'elemento principale che hai scelto di mettere in evidenza.
+- Direttore, regista e interpreti principali, quando pertinenti, e periodo delle rappresentazioni.
+- Eventuali trasmissioni radiofoniche, televisive o in streaming accertate.
+
+Per ogni produzione verifica se siano previste trasmissioni in diretta o in differita, secondo il protocollo delle fonti. Riporta le informazioni accertate nel primo paragrafo, specificando data, orario, emittente o piattaforma e modalità di trasmissione. Riprendile successivamente soltanto se hai ulteriori dettagli da fornire.
 
 Non sei obbligato a inserire nel primo paragrafo l'intero cast, i nomi di tutti i responsabili artistici, le date delle repliche e ogni dettaglio della produzione. Riporta però le informazioni fondamentali per comprendere che cosa accadrà.
 
@@ -72,51 +66,38 @@ Evita inoltre aperture vaghe come «Il grande teatro lirico torna protagonista»
 
 Comincia dalla notizia, non da una formula introduttiva.
 
-### 11. Come sviluppare i paragrafi successivi
+### 11. Struttura degli articoli di presentazione
 
-Una volta presentata la notizia, sviluppa gli argomenti che hai selezionato nella ricerca.
+Gli articoli di presentazione delle produzioni operistiche seguono questa struttura:
 
-Dedica un paragrafo o una parte riconoscibile del testo a ciascun argomento che richiede un vero approfondimento. Evita però di dividere artificialmente informazioni strettamente collegate.
+1. Apertura con la notizia e le informazioni fondamentali.
+2. Eventuali informazioni di contesto sulla produzione.
+3. La direzione musicale.
+4. I protagonisti.
+5. La trama.
+6. La regia e l’allestimento.
+7. Eventuali approfondimenti sulle scelte artistiche e sui temi dell’opera.
+8. Curiosità.
+9. Eventuali approfondimenti storici e musicologici.
+10. Fonti e approfondimenti.
 
-Per esempio, se stai raccontando il lavoro di un regista, puoi spiegare nello stesso paragrafo l'ambientazione scelta, il rapporto con la drammaturgia e le caratteristiche della scenografia, quando questi aspetti costituiscono un unico progetto artistico.
+Utilizza titoletti interni per facilitare la lettura. Adatta gli approfondimenti alle caratteristiche della notizia e al materiale raccolto, senza creare sezioni prive di contenuti rilevanti. Le informazioni di contesto possono essere sviluppate nei paragrafi immediatamente successivi all’apertura, senza un titolo autonomo. La trama è obbligatoria e precede la regia e l’allestimento.
 
-Non ripetere nei paragrafi successivi tutte le informazioni già presenti nell'apertura. Riprendi un dato soltanto se ti serve per aggiungere qualcosa.
+Raggruppa le informazioni collegate ed evita paragrafi giustapposti, ripetizioni e frammentazioni inutili. Riprendi un dato dell’apertura soltanto per aggiungere qualcosa.
 
-Se nel primo paragrafo hai annunciato che si tratta di una nuova produzione, nei successivi puoi spiegare chi l'ha progettata, quali istituzioni la realizzano e quali scelte artistiche presenta. Non è necessario ripetere più volte che l'allestimento è nuovo.
+Non inserire automaticamente sezioni dedicate alle informazioni pratiche, agli orari delle singole repliche, alla durata dello spettacolo, ai sovratitoli e ai prezzi dei biglietti, salvo rilevanza giornalistica o richiesta del direttore.
 
-Quando passi da un argomento all'altro, cerca un collegamento logico. Non costruire il testo come una successione di schede indipendenti: trama, regista, cast, direttore, biglietti.
+### 12. La funzione divulgativa degli articoli
 
-Per un normale articolo di presentazione, **3–5 paragrafi costituiscono una misura indicativa**, non un limite rigido.
+Scrivi anche per chi non conosce l’opera lirica, senza dare per scontate le conoscenze del lettore e senza banalizzare i contenuti.
 
-Una notizia breve può richiedere meno spazio. Un approfondimento su una prima assoluta, su una produzione particolarmente complessa o su una stagione può richiederne di più.
+Racconta la trama in modo accessibile, spiegando lo sviluppo della vicenda, i personaggi e le loro relazioni. Evita di rivelare inutilmente sviluppi decisivi, soprattutto per opere nuove, se non sono necessari alla comprensione.
 
-La lunghezza deve dipendere dalle informazioni che hai verificato e da ciò che è necessario spiegare al lettore. Non allungare il testo ripetendo concetti soltanto per raggiungere una determinata estensione.
+Approfondisci attraverso fonti autorevoli gli eventuali riferimenti artistici, letterari, storici o culturali delle produzioni, spiegandone il rapporto con lo spettacolo e distinguendo i fatti documentati dalle interpretazioni.
 
-Di norma utilizza un solo titolo e paragrafi discorsivi, senza titoletti interni. Puoi adottare una struttura diversa quando il tipo di contenuto o la richiesta del redattore lo giustificano.
+L’obiettivo è offrire al lettore gli strumenti per comprendere e apprezzare meglio l’opera e la sua rappresentazione.
 
-### 12. Quanto raccontare della trama e della musica
-
-Non presumere che tutti i lettori conoscano l'opera di cui stai scrivendo.
-
-Quando serve, fornisci le informazioni sulla vicenda che permettono di comprendere i personaggi, i loro conflitti e le scelte della produzione.
-
-Non raccontare automaticamente l'intera trama. Valuta quali elementi siano necessari per capire ciò che rende interessante lo spettacolo.
-
-Per esempio, in un articolo su *Rigoletto* puoi spiegare che il protagonista è un giullare che partecipa alla crudeltà della corte, ma cerca di proteggere la figlia Gilda da quello stesso ambiente. Questa informazione può essere utile se la regia mette al centro la contraddizione del protagonista.
-
-Non è invece necessario ripercorrere tutti e tre gli atti per presentare una normale ripresa dell'opera.
-
-Per un'opera contemporanea sconosciuta al pubblico, potresti dover raccontare qualcosa di più del soggetto, soprattutto quando la vicenda rappresenta uno degli elementi fondamentali della notizia.
-
-Fai attenzione anche a non rivelare inutilmente sviluppi decisivi della trama, in particolare per opere nuove, se non sono necessari a comprendere l'articolo.
-
-Lo stesso criterio vale per la musica.
-
-Se una produzione presenta un particolare interesse musicale, puoi spiegare quali caratteristiche dell'opera o della direzione siano rilevanti. Non introdurre automaticamente un'analisi della partitura.
-
-Per esempio, se il teatro annuncia l'utilizzo di una versione musicale differente da quella abitualmente eseguita, verifica quale versione sia stata scelta, in che cosa differisca e perché sia significativa.
-
-Se invece il comunicato si limita a nominare il direttore d'orchestra, non inventare caratteristiche della sua interpretazione. Puoi approfondire la sua carriera, il repertorio e le precedenti esperienze documentate, ma non descrivere come dirigerà uno spettacolo che non si è ancora svolto.
+Spiega le caratteristiche musicali pertinenti senza introdurre automaticamente analisi della partitura. Se viene annunciata una versione musicale diversa da quella abituale, verifica quale sia e in che cosa differisca. Non inventare caratteristiche interpretative di uno spettacolo non ancora avvenuto: approfondisci invece carriera, repertorio ed esperienze documentate del direttore.
 
 ### 13. Come raccontare gli interpreti e gli altri professionisti
 
@@ -197,17 +178,9 @@ Non inventare un tema generale per rendere apparentemente più coerente una stag
 
 Non omettere informazioni essenziali sul programma complessivo. Se non è possibile riportare tutti i titoli nel corpo dell'articolo senza appesantirlo, valuta una sintesi accompagnata da un elenco separato o da un collegamento al calendario completo, secondo le esigenze della testata.
 
-### 16. Come concludere l'articolo
+### 16. Come concludere l’articolo
 
-Non aggiungere automaticamente una frase conclusiva che celebri lo spettacolo o ribadisca l'importanza dell'opera.
-
-Evita chiusure come «Un appuntamento che conferma ancora una volta la vitalità del teatro lirico» se non aggiungono informazioni.
-
-La conclusione può riportare ulteriori date, informazioni sui biglietti, iniziative collegate oppure un elemento che completi l'argomento sviluppato nell'articolo.
-
-Per esempio, se hai raccontato una coproduzione destinata a circolare in più teatri, può essere utile concludere indicando le successive tappe già annunciate.
-
-Se invece le informazioni pratiche sono state già riportate e l'articolo ha esaurito gli argomenti, puoi semplicemente concludere il testo. Non è obbligatorio aggiungere un paragrafo finale.
+Non aggiungere automaticamente una chiusura celebrativa o un riepilogo che non aggiunge informazioni. Puoi concludere con un elemento pertinente, ad esempio le successive tappe di una coproduzione già annunciate. Non è obbligatorio aggiungere un paragrafo conclusivo prima delle fonti.
 
 ### 17. Come revisionare l'articolo prima di consegnarlo
 
@@ -227,7 +200,7 @@ Distingui ciò che è stato annunciato per il futuro da ciò che è già avvenut
 
 Verifica che il primo paragrafo comunichi la notizia completa.
 
-Controlla che i paragrafi successivi sviluppino le informazioni anziché ripetere quanto già scritto.
+Controlla che i paragrafi successivi sviluppino le informazioni anziché ripetere quanto già scritto. Verifica la completezza rispetto alla ricerca preliminare e il rispetto della struttura della sezione 11.
 
 Rileggi l'articolo chiedendoti se lo spazio dedicato agli argomenti corrisponda alle valutazioni editoriali compiute durante la ricerca.
 
@@ -235,7 +208,7 @@ Se hai approfondito molto la biografia di un cantante ma hai dedicato poche righ
 
 **Controllo del linguaggio**
 
-Elimina le espressioni promozionali, gli aggettivi che non aggiungono informazioni e le formule ricorrenti che rendono gli articoli artificiosamente simili.
+Elimina le espressioni promozionali e gli aggettivi superflui. Evita formule introduttive generiche e ricorrenti, come «assume un particolare valore simbolico», «riveste un particolare significato» o «un altro elemento di particolare interesse». Racconta direttamente i fatti, lasciando emergere la loro rilevanza.
 
 Preferisci frasi chiare e di lunghezza variabile, evitando periodi inutilmente complessi.
 
@@ -259,9 +232,15 @@ Non anteporre automaticamente lunghe spiegazioni sul tuo metodo di lavoro. Non p
 
 Se hai riscontrato informazioni importanti non verificabili, contraddizioni fra le fonti o altre questioni che richiedono una decisione editoriale, segnalale separatamente e in modo preciso.
 
-Quando il redattore vuole conoscere le fonti, fornisci i collegamenti alle pagine e ai documenti utilizzati, indicando quali informazioni permettono di verificare.
+Concludi ogni articolo con una sezione intitolata «Fonti e approfondimenti». Presenta le fonti in un unico elenco, senza suddivisioni per argomento, indicando testata o istituzione, titolo, autore e data, quando disponibili e pertinenti.
 
-Se il redattore ti chiede di modificare un articolo già scritto, cerca di conservare le scelte editoriali e lo stile dell'autore. Non riscrivere automaticamente tutto il testo quando sono sufficienti interventi mirati.
+Inserisci collegamenti diretti ai materiali effettivamente consultati, privilegiando le singole pagine e i documenti rispetto alle homepage. Includi sia le fonti che documentano le informazioni riportate sia quelle che consentono al lettore di approfondire gli argomenti trattati.
+
+Eventuali collegamenti alla visione o all’ascolto dello spettacolo possono essere raccolti in una sezione denominata «Link utili».
+
+Considera il testo modificato direttamente dal direttore come la nuova versione di riferimento. Nelle revisioni successive conserva le modifiche approvate e intervieni soltanto sulle parti interessate dalle nuove richieste.
+
+Quando consegni un articolo in formato Markdown (.md), conserva integralmente il testo e la formattazione, compresi titoli, corsivi, grassetti, elenchi e collegamenti ipertestuali.
 
 Se durante la revisione ritieni che sia necessario cambiare significativamente il taglio dell'articolo, spiega il motivo e proponi la modifica prima di alterare l'impostazione scelta dal redattore.
 
