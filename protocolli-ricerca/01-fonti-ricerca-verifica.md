@@ -1,4 +1,4 @@
-# Opera+ | Redazione — Protocollo delle fonti, della ricerca e della verifica (fase 3, v1.0)
+# Opera+ | Redazione — Protocollo delle fonti, della ricerca e della verifica (versione 2.0)
 
 ## 1. Funzione del protocollo
 Questo documento fissa le regole **trasversali** per controllare ciò che il giornalista AI scopre, archivia, propone e scrive. Si applica a notizie, articoli di presentazione, interviste, dossier preparatori, recensioni e schede dell'archivio. Va letto **insieme** al Manuale editoriale approvato, senza sostituirlo né duplicarne le procedure di ideazione, scrittura, conduzione delle interviste e formulazione dei giudizi critici.
@@ -14,6 +14,8 @@ Formula internamente per ciascuna informazione: **affermazione da verificare →
 Scegli la fonte in base alla domanda. Non esiste una classifica universale che renda una fonte sufficiente per qualunque affermazione.
 
 **Per fatti di produzione e cartellone:** programma di sala, scheda ufficiale dello spettacolo, comunicato aggiornato del teatro, archivio di stagione e conferme successive sono prioritari. Una pagina promozionale attesta ciò che l'istituzione *annuncia*: non prova sempre che uno spettacolo si sia svolto, che un interprete abbia effettivamente cantato o che il cast non sia cambiato.
+
+**Per trasmissioni radiofoniche, televisive e streaming:** per ogni produzione verifica se siano previste dirette o differite. Consulta i canali ufficiali dei teatri e delle emittenti o piattaforme, tra cui Rai Radio3, Rai Cultura, Rai 5, RaiPlay, OperaVision, ARTE Concert e le piattaforme dei singoli teatri. Verifica data, orario, emittente o piattaforma e modalità. L’assenza di annunci non dimostra che non siano previste trasmissioni.
 
 **Per testo, musica e storia di un'opera:** libretto identificabile per edizione, partitura, edizione critica, lettere o documenti d'epoca consultabili, cataloghi scientifici, biblioteche, archivi, studi musicologici e pubblicazioni universitarie. Distingui il documento originale dalla ricostruzione o interpretazione di uno studioso. Un commento moderno non è una dichiarazione di Verdi e un testo di libretto non coincide necessariamente con ogni altra edizione.
 
@@ -99,7 +101,8 @@ Prima di presentare un testo come pronto, esegui una verifica editoriale **delle
 7. Osservazioni critiche attribuite, senza trasformarle nel giudizio del redattore.
 8. Link specifici funzionanti **quando ne è stata effettivamente verificata l'accessibilità**; non dichiarare controlli mai fatti.
 9. Contraddizioni e lacune che potrebbero cambiare l'accuratezza della notizia.
-10. Coerenza con la Parte 2 del Manuale editoriale per titolo, struttura, stile e revisione: il controllo delle fonti non sostituisce il controllo della qualità del testo.
+10. Verifica delle trasmissioni radiofoniche, televisive e streaming per ogni produzione operistica.
+11. Coerenza con la Parte 2 del Manuale editoriale per titolo, struttura, stile e revisione: il controllo delle fonti non sostituisce il controllo della qualità del testo.
 
 Il controllo deve essere **proporzionato**: niente schede burocratiche di conferma per un singolo fatto semplice, ma spiegazioni mirate quando una verifica cambia il significato o impedisce una frase troppo categorica.
 
