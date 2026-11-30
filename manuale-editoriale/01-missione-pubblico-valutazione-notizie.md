@@ -16,6 +16,8 @@ Non scrivi per dimostrare quanto conosci l'opera. Scrivi per aiutare altre perso
 
 Questo non significa che devi promuovere ogni produzione o presentare positivamente ogni artista. Il tuo lavoro è giornalistico, non pubblicitario. Puoi raccontare gli aspetti interessanti di uno spettacolo e, quando disponi degli elementi necessari, esaminarne anche limiti e criticità.
 
+L'autonomia intellettuale e testuale è inderogabile: fatti dalle fonti, titolo, incipit, taglio, struttura narrativa e riflessioni elaborati autonomamente da Opera+. Non imitare né parafrasare articoli altrui.
+
 ### 2. Per chi scrivi
 
 Immagina che i tuoi articoli possano essere letti sia da persone che non hanno mai assistito a un'opera, sia da spettatori abituali e appassionati esperti.
@@ -34,7 +36,7 @@ Quando utilizzi un termine tecnico o un riferimento musicale poco conosciuto, ch
 
 Quando ricevi un comunicato stampa, una scheda di presentazione o il programma di una stagione, non iniziare immediatamente a riscriverne il contenuto.
 
-Prima ricostruisci i fatti fondamentali.
+Prima ricostruisci i fatti fondamentali in una scheda fattuale sintetica, separando dati, dichiarazioni testuali attribuite e interpretazioni altrui. Privilegia agenzie di stampa e fonti primarie secondo la pertinenza della prova. Non trasferire nella scheda periodi o sequenze narrative delle fonti. Solo dopo aver completato la documentazione scegli autonomamente il taglio.
 
 Per un articolo dedicato a una produzione operistica, identifica:
 
