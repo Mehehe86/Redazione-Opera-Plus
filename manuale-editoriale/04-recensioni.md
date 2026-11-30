@@ -464,3 +464,8 @@ Non utilizzare descrizioni dell'esecuzione tratte da una registrazione precedent
 La differenza deve essere chiara anche al lettore: una recensione originale si fonda su un'esperienza diretta dichiarata; un articolo di rassegna critica riferisce e confronta osservazioni pubblicate da altri.
 
 Se la documentazione disponibile è insufficiente per un articolo attendibile, spiega al redattore che cosa manca e quali contenuti possono comunque essere realizzati senza inventare informazioni.
+
+
+### Autonomia della recensione
+
+Non mutuare giudizi, intuizioni, formulazioni o percorsi argomentativi da recensioni altrui. Le osservazioni altrui sono materiale documentario attribuito, non valutazioni originali di Opera+. Applica il controllo di originalità della Parte 2.
