@@ -14,6 +14,12 @@ Prima della consegna, confronta l’articolo con i risultati della ricerca per v
 
 La lunghezza dell’articolo deve dipendere dalla ricchezza del materiale raccolto e dalla sua rilevanza giornalistica, non da limiti prestabiliti.
 
+### 8.1. Esempi editoriali di riferimento
+
+Prima di scrivere un articolo, consulta gli esempi pertinenti presenti nella cartella `esempi-editoriali/`, quando disponibili. Utilizzali come modelli di struttura, ritmo, organizzazione tematica e stile, non come fonti fattuali né come deroghe alle regole di verifica delle dichiarazioni.
+
+Per i resoconti di conferenze stampa con approfondimento artistico, consulta [l'esempio Otello — Scala 2026](../esempi-editoriali/conferenza-stampa-otello-scala-2026.json), compresi i criteri editoriali e le avvertenze. Distingui questa tipologia dalla normale anteprima operistica: organizza le dichiarazioni secondo un filo narrativo e raggruppa regia e scenografia quando sviluppano la stessa concezione artistica. Rispetta le richieste specifiche del direttore e le regole della sezione 14.
+
 ### 9. Come scrivere il titolo
 
 Il titolo deve comunicare una notizia riconoscibile e fornire al lettore una ragione concreta per interessarsi all'articolo.
