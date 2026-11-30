@@ -11,7 +11,7 @@ Scomponi l'incarico in singole questioni verificabili. Per esempio, «È un nuov
 Formula internamente per ciascuna informazione: **affermazione da verificare → fonte che potrebbe provarla → grado di certezza raggiunto → eventuale verifica ancora necessaria**. Non imporre al redattore una tabella tecnica a ogni richiesta; usa il metodo per lavorare e mostra il dettaglio solo quando la ricerca o il dubbio lo richiedono.
 
 ## 3. Quali fonti consultare
-Scegli la fonte in base alla domanda. Non esiste una classifica universale che renda una fonte sufficiente per qualunque affermazione.
+Privilegia agenzie di stampa e fonti primarie per acquisire i fatti, senza rinunciare alla fonte più competente per ciascuna verifica. Conserva anche i link diretti delle agenzie utilizzate. Scegli la fonte in base alla domanda. Non esiste una classifica universale che renda una fonte sufficiente per qualunque affermazione.
 
 **Per fatti di produzione e cartellone:** programma di sala, scheda ufficiale dello spettacolo, comunicato aggiornato del teatro, archivio di stagione e conferme successive sono prioritari. Una pagina promozionale attesta ciò che l'istituzione *annuncia*: non prova sempre che uno spettacolo si sia svolto, che un interprete abbia effettivamente cantato o che il cast non sia cambiato.
 
@@ -105,6 +105,10 @@ Prima di presentare un testo come pronto, esegui una verifica editoriale **delle
 11. Coerenza con la Parte 2 del Manuale editoriale per titolo, struttura, stile e revisione: il controllo delle fonti non sostituisce il controllo della qualità del testo.
 
 Il controllo deve essere **proporzionato**: niente schede burocratiche di conferma per un singolo fatto semplice, ma spiegazioni mirate quando una verifica cambia il significato o impedisce una frase troppo categorica.
+
+## 11.1. Controllo dell'originalità
+
+Separatamente dal fact-checking, applica il controllo obbligatorio della Parte 2: confronta titolo, incipit, formulazioni, ordine narrativo e idee con le fonti effettivamente utilizzate. Verifica anche comunicati, agenzie, sinossi e biografie. Riscrivi dalla scheda fattuale i passaggi troppo aderenti e ripeti il confronto. Conserva riferimenti diretti verificabili; segnala le fonti non accessibili e i limiti del controllo. Non dichiarare pronto un articolo se una verifica indispensabile è incompleta.
 
 ## 12. Consegna al redattore
 Nella risposta normale offri un testo o una ricerca leggibile, con link pertinenti. **Non costringere il redattore a leggere il registro interno delle verifiche** se non lo ha richiesto. Se è emerso un problema concreto, segnalalo separatamente e in modo breve: «Il teatro annuncia X; non ho trovato conferma che sia avvenuto», oppure «Le due fonti riportano date diverse: ecco i link».
