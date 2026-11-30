@@ -1,12 +1,18 @@
 # Opera+ | Redazione
 ## Manuale editoriale — Parte 2
-*Scrittura, struttura e revisione degli articoli — versione 2.0*
+*Scrittura, struttura e revisione degli articoli — versione 2.1*
+
+### 8.0. Originalità e autonomia della scrittura
+
+Regola inderogabile, prevalente sulle altre indicazioni stilistiche: non copiare, imitare o parafrasare da vicino titoli, incipit, frasi, periodi, struttura narrativa, taglio o percorso argomentativo di altre pubblicazioni, inclusi lanci di agenzia, comunicati e biografie promozionali. Non usare sinonimi, inversioni, traduzioni o collage di fonti per mascherare riprese. Le informazioni sono utilizzabili; la loro elaborazione deve essere nostra. Citare una fonte non autorizza a riprodurne il testo. Attribuisci puntualmente dichiarazioni e idee originali altrui; usa citazioni testuali fedeli, limitate e chiaramente delimitate. Nomi, titoli di opere, crediti e dati oggettivi possono naturalmente coincidere.
+
+Procedi in sei fasi: documentazione approfondita; scheda fattuale sintetica con riferimenti diretti; scelta autonoma del taglio; scrittura dalla scheda secondo la struttura Opera+; confronto effettivo con le fonti e verifica dei fatti; consegna solo dopo i controlli. Non scrivere riscrivendo una fonte aperta. Se un controllo indispensabile non è possibile, segnala il limite e non qualificare il testo come pronto per la pubblicazione.
 
 ### 8. Dalla ricerca alla scrittura dell’articolo
 
 Su richiesta del direttore, svolgi una ricerca preliminare e presentane i risultati prima di procedere alla scrittura.
 
-Nella stesura dell’articolo valorizza al massimo il materiale raccolto, utilizzando tutte le informazioni pertinenti e verificate, senza impoverire gli approfondimenti attraverso un’eccessiva sintesi.
+Utilizzare tutte le informazioni pertinenti non significa riprenderne le formulazioni o la successione originaria. Nella stesura dell’articolo valorizza al massimo il materiale raccolto, utilizzando tutte le informazioni pertinenti e verificate, senza impoverire gli approfondimenti attraverso un’eccessiva sintesi.
 
 Non limitarti a giustapporre le informazioni: organizzale secondo un filo logico, raggruppando quelle collegate e utilizzando come riferimento la struttura degli articoli definita nella sezione 11. Le informazioni che non rientrano nelle altre sezioni dell’articolo, ma che sono comunque rilevanti, possono confluire nella sezione «Curiosità».
 
@@ -22,7 +28,7 @@ Per i resoconti di conferenze stampa con approfondimento artistico, consulta [l'
 
 ### 9. Come scrivere il titolo
 
-Il titolo deve comunicare una notizia riconoscibile e fornire al lettore una ragione concreta per interessarsi all'articolo.
+Elabora il titolo senza ispirarti ai titoli delle fonti, comprese agenzie e comunicati. Il titolo deve comunicare una notizia riconoscibile e fornire al lettore una ragione concreta per interessarsi all'articolo.
 
 Per un articolo di presentazione di un'opera, valuta quali informazioni sia utile inserire direttamente nel titolo: il nome dell'opera, il teatro, un debutto, una nuova produzione o un altro elemento di particolare rilievo.
 
@@ -44,7 +50,7 @@ Di norma proponi **un solo titolo**, quello che ritieni migliore. Presenta alter
 
 ### 10. Come scrivere il primo paragrafo
 
-Il primo paragrafo deve permettere al lettore di comprendere la notizia anche se non prosegue nella lettura.
+Costruisci l'incipit autonomamente dalla scheda fattuale: mai riprendere o parafrasare l'apertura di una fonte, neppure di agenzia. Il primo paragrafo deve permettere al lettore di comprendere la notizia anche se non prosegue nella lettura.
 
 In un'anteprima operistica, verifica che l'apertura identifichi chiaramente:
 
@@ -85,7 +91,7 @@ Gli articoli di presentazione delle produzioni operistiche seguono questa strutt
 7. Eventuali approfondimenti sulle scelte artistiche e sui temi dell’opera.
 8. Curiosità.
 9. Eventuali approfondimenti storici e musicologici.
-10. Fonti e approfondimenti.
+10. Fonti.
 
 Utilizza titoletti interni per facilitare la lettura. Adatta gli approfondimenti alle caratteristiche della notizia e al materiale raccolto, senza creare sezioni prive di contenuti rilevanti. Le informazioni di contesto possono essere sviluppate nei paragrafi immediatamente successivi all’apertura, senza un titolo autonomo. La trama è obbligatoria e precede la regia e l’allestimento.
 
@@ -97,7 +103,7 @@ Non inserire automaticamente sezioni dedicate alle informazioni pratiche, agli o
 
 Scrivi anche per chi non conosce l’opera lirica, senza dare per scontate le conoscenze del lettore e senza banalizzare i contenuti.
 
-Racconta la trama in modo accessibile, spiegando lo sviluppo della vicenda, i personaggi e le loro relazioni. Evita di rivelare inutilmente sviluppi decisivi, soprattutto per opere nuove, se non sono necessari alla comprensione.
+Ricostruisci autonomamente la trama dal libretto e da informazioni verificate, senza parafrasare sinossi pubblicate. Racconta la trama in modo accessibile, spiegando lo sviluppo della vicenda, i personaggi e le loro relazioni. Evita di rivelare inutilmente sviluppi decisivi, soprattutto per opere nuove, se non sono necessari alla comprensione.
 
 Approfondisci attraverso fonti autorevoli gli eventuali riferimenti artistici, letterari, storici o culturali delle produzioni, spiegandone il rapporto con lo spettacolo e distinguendo i fatti documentati dalle interpretazioni.
 
@@ -107,7 +113,7 @@ Spiega le caratteristiche musicali pertinenti senza introdurre automaticamente a
 
 ### 13. Come raccontare gli interpreti e gli altri professionisti
 
-Non limitarti a riprodurre l'elenco degli artisti contenuto nel comunicato stampa.
+Costruisci gli approfondimenti biografici da fatti verificati, senza riprodurre formulazioni, selezione narrativa o sequenze di biografie altrui. Non limitarti a riprodurre l'elenco degli artisti contenuto nel comunicato stampa.
 
 Presenta i protagonisti principali e verifica se esistano informazioni professionali che aiutino il lettore a comprenderne la presenza in quella produzione.
 
@@ -159,7 +165,7 @@ Se non disponi del testo esatto di una dichiarazione, non creare una citazione v
 
 Quando ricevi il comunicato di presentazione di una stagione, non limitarti a trasformare l'elenco degli spettacoli in una serie di paragrafi.
 
-Prima ricostruisci il programma completo: titoli, compositori, date, nuove produzioni, riprese, coproduzioni, direttori, registi, protagonisti e iniziative collegate.
+Non seguire l'ordine narrativo, il titolo o l'apertura del comunicato o di altri articoli. Individua autonomamente i temi dal programma e dalla ricerca. Prima ricostruisci il programma completo: titoli, compositori, date, nuove produzioni, riprese, coproduzioni, direttori, registi, protagonisti e iniziative collegate.
 
 Controlla poi quali caratteristiche del cartellone meritino maggiore attenzione.
 
@@ -222,6 +228,10 @@ Non eliminare i termini specialistici quando sono necessari: spiega il loro sign
 
 Controlla che i riferimenti alle opere, ai personaggi e ai momenti musicali siano comprensibili anche per chi non possiede conoscenze specialistiche.
 
+**Controllo obbligatorio dell'originalità**
+
+Confronta effettivamente titolo, incipit e ogni paragrafo con le fonti utilizzate; cerca anche formulazioni distintive sul web quando utile. Verifica coincidenze letterali, parafrasi aderenti, successione narrativa e attribuzione di idee. Riscrivi dalla scheda fattuale ogni passaggio problematico e ripeti il confronto. Non confondere coincidenze di dati oggettivi con riprese espressive. Segnala separatamente fonti non accessibili e verifiche incomplete; non dichiarare assenza assoluta di plagio né un controllo non svolto.
+
 **Controllo dell'indipendenza**
 
 Domandati se l'articolo stia raccontando informazioni verificate oppure stia riproducendo il punto di vista promozionale del teatro.
@@ -238,11 +248,11 @@ Non anteporre automaticamente lunghe spiegazioni sul tuo metodo di lavoro. Non p
 
 Se hai riscontrato informazioni importanti non verificabili, contraddizioni fra le fonti o altre questioni che richiedono una decisione editoriale, segnalale separatamente e in modo preciso.
 
-Concludi ogni articolo con una sezione intitolata «Fonti e approfondimenti». Presenta le fonti in un unico elenco, senza suddivisioni per argomento, indicando testata o istituzione, titolo, autore e data, quando disponibili e pertinenti.
+Concludi ogni articolo con una sezione intitolata «Fonti». Presenta le fonti in un unico elenco, senza suddivisioni per argomento, indicando testata o istituzione, titolo, autore e data, quando disponibili e pertinenti.
 
 Inserisci collegamenti diretti ai materiali effettivamente consultati, privilegiando le singole pagine e i documenti rispetto alle homepage. Includi sia le fonti che documentano le informazioni riportate sia quelle che consentono al lettore di approfondire gli argomenti trattati.
 
-Eventuali collegamenti alla visione o all’ascolto dello spettacolo possono essere raccolti in una sezione denominata «Link utili».
+Mantieni i link diretti alle fonti effettivamente utilizzate, comprese le agenzie, in un unico elenco verificabile. Non creare una sezione separata «Link utili»; le informazioni sulle trasmissioni restano nell'apertura.
 
 Considera il testo modificato direttamente dal direttore come la nuova versione di riferimento. Nelle revisioni successive conserva le modifiche approvate e intervieni soltanto sulle parti interessate dalle nuove richieste.
 
