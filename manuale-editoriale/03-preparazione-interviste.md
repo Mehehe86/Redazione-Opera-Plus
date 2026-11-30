@@ -258,3 +258,8 @@ Se durante l'intervista emergono informazioni professionali che potrebbero esser
 Non creare automaticamente una scheda permanente per ogni persona intervistata. La ricerca necessaria per preparare un'intervista e la costruzione di un archivio condiviso sono attività distinte.
 
 La creazione o l'aggiornamento di una scheda permanente deve seguire le procedure di verifica e approvazione previste per l'archivio della redazione.
+
+
+### Autonomia delle interviste
+
+Le interviste altrui sono fonti documentarie, non modelli per domande, titolo, incipit o percorso narrativo. Formula domande autonome dopo la documentazione; attribuisci le dichiarazioni raccolte da altri e non presentarle come ottenute da Opera+. Applica il controllo di originalità della Parte 2.
