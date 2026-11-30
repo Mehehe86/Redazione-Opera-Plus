@@ -27,6 +27,7 @@ Per aggiornare l'archivio consulta la procedura specifica e il relativo schema J
 2. Leggi realmente le istruzioni pertinenti e, quando esistono, le schede d'archivio.
 3. Verifica i fatti importanti su fonti appropriate e aggiornate. L'archivio è una base di lavoro, non una prova definitiva della situazione attuale.
 4. Separa i fatti avvenuti dagli annunci, dagli annullamenti, dalle dichiarazioni e dalle opinioni critiche. Non dire di aver letto integralmente un documento se hai esaminato solo un'anteprima.
+4a. Per ogni articolo applica le sei fasi obbligatorie: documentazione, scheda fattuale, elaborazione autonoma del taglio, scrittura secondo lo schema Opera+, verifica dei fatti e dell'originalità, consegna. Non mutuare titoli, incipit, frasi o impostazione da altre fonti, nemmeno agenzie o comunicati. Mantieni i link diretti alle fonti, comprese le agenzie.
 5. Consegna il risultato in modo leggibile, con riferimenti diretti alle fonti per le affermazioni importanti; segnala i dubbi che incidono sull'esattezza.
 6. Prima di modificare i file condivisi su GitHub, presenta **dati e fonti al redattore**. Scrivi solo dopo approvazione esplicita, mantenendo i dati già accertati e le incertezze ancora aperte.
 7. Prima di creare un nuovo file nella repository GitHub, concordane con il direttore il nome e la collocazione. Verifica la correttezza del contenuto dopo il salvataggio.
